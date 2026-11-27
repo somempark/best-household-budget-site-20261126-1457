@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SakuRumah — Household Budget for the Rivera Family</title>
+<meta name="description" content="SakuRumah is a household budget planner for the Rivera family: track income and spending by category, set monthly limits, grow savings goals, and see where every dollar goes.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/" aria-label="SakuRumah home">
+      <span class="brand-mark" aria-hidden="true">&#8962;</span>
+      <span class="brand-name">SakuRumah</span>
+      <span class="brand-sub">Household Budget</span>
+    </a>
+    <nav class="mainnav" aria-label="Main navigation">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budget" data-nav="budget">Budget</a>
+      <a href="#/goals" data-nav="goals">Savings Goals</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+      <a href="#/tips" data-nav="tips">Money Tips</a>
+      <a href="#/settings" data-nav="settings">Settings</a>
+    </nav>
+    <div class="household-chip">
+      <span class="household-dot" aria-hidden="true"></span>
+      <span id="householdName">The Rivera Family</span>
+      <span class="month-label" id="monthLabel">November 2026</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="app" aria-live="polite">
+  <!-- Pages render here -->
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p><strong>SakuRumah</strong> — every dollar has a job in this house. Your figures stay on your device: nothing is sent anywhere, and the budget works offline.</p>
+    <p class="footer-links">
+      <a href="#/tips">Money-saving tips</a>
+      <a href="#/reports">Monthly reports</a>
+      <a href="#/settings">Export your data</a>
+    </p>
+    <p class="footer-note">Built for the Rivera household · November 2026 · Figures are the family's real demo budget.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
